@@ -1,4 +1,4 @@
-# Jesse Destroys
+# Jesse Spencer
 
 Personal case study portfolio and landing page at [jessespencer.dev](https://jessespencer.dev).
 

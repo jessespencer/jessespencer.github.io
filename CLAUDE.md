@@ -1,4 +1,4 @@
-# Jesse Destroys — Project Instructions
+# Jesse Spencer — Project Instructions
 
 ## Overview
 

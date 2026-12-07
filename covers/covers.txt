@@ -23,4 +23,5 @@ constellation     https://jessespencer.dev/constellation/        zoom=1.4&x=38&y
 five              https://jessespencer.dev/five/                 zoom=1&x=50&y=15
 keyboard-ui       https://jessespencer.dev/keyboard-ui/          zoom=2.1&y=50
 skeuo-ui          https://jessespencer.dev/skeuo-ui/             zoom=1.55&y=50
+hipster-holiday   https://hipsterholiday.com/                    zoom=1&y=50
 brooding-hopster  -                                              zoom=1

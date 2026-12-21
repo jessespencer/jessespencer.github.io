@@ -16,6 +16,7 @@ park-pulse        https://jessespencer.dev/park-pulse/           zoom=1.3&x=50&y
 jessewspencer     https://www.jessewspencer.com                  zoom=1.15&x=30&y=60
 glider            https://jessespencer.dev/glider/               zoom=1.05&y=62
 laser-head        -                                              zoom=1&x=50&y=40
+sine-runner       https://jessespencer.dev/sine-runner/          zoom=1&x=50&y=0
 atlas             https://jessespencer.dev/bible/atlas/          zoom=1.3&y=60
 lineage           https://jessespencer.dev/bible/lineage/        zoom=1&y=45
 by-heart          https://jessespencer.dev/bible/byheart/        zoom=1.25&x=50&y=42
